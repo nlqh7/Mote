@@ -13,7 +13,7 @@
 
 **Web playground:** [Try Mote in your browser](https://nlqh.online/mote/#play)
 
-**Windows download:** [Releases & downloads](https://github.com/nlqh7/Mote/releases)
+**Windows download:** [Download the installer ZIP](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [Release notes](https://github.com/nlqh7/Mote/releases/tag/v0.6.0) (installer preview; see installation notes below).
 
 ## Project
 
@@ -40,7 +40,7 @@ This release is an **installer preview**, not a portable or independently securi
 
 The release includes an uninstall script. Its intended emergency pause shortcut is `Ctrl + Alt + Shift + M`; the companion also includes a cursor-recovery process, but recovery in every failure case is not guaranteed.
 
-SHA-256 of the current archive: `b68f1ad1b944e657136d340edf2afc3c48e34165087898cc55e6ff7b8b093edb`.
+Archive integrity: [SHA-256 checksum file](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip.sha256).
 
 ## Feedback
 

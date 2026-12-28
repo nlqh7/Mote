@@ -13,7 +13,7 @@
 
 **网页试玩：** [打开 Mote 试玩网页](https://nlqh.online/mote/#play)
 
-**桌面版下载：** [前往 GitHub Releases 下载](https://github.com/nlqh7/Mote/releases)
+**桌面版下载：** [直接下载 Windows ZIP](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [版本记录](https://github.com/nlqh7/Mote/releases/tag/v0.6.0)（安装预览版，请先看下方安装说明）。
 
 ## 关于 Mote
 
@@ -40,7 +40,7 @@ Mote 是受到 [Bitan 的 Cat Cursor](https://www.catcursor.space/) 启发后独
 
 包内附有卸载脚本。应急暂停快捷键为 `Ctrl + Alt + Shift + M`，程序包含光标恢复守护机制，但还不能保证所有异常情况都能恢复。
 
-当前 ZIP SHA-256：`be656b2f2cebc331eb74bb3d0e3a41fd8435052f9053fbb9454fec9ec5874711`。
+压缩包校验：[SHA-256 校验文件](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip.sha256)。
 
 ## 反馈
 

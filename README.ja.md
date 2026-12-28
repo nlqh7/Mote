@@ -13,7 +13,7 @@
 
 **ブラウザ版：** [Mote を試す](https://nlqh.online/mote/#play)
 
-**Windows 版ダウンロード：** [GitHub Releases](https://github.com/nlqh7/Mote/releases)
+**Windows 版ダウンロード：** [インストーラー ZIP をダウンロード](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [変更履歴](https://github.com/nlqh7/Mote/releases/tag/v0.6.0)（プレビュー版、下記の注意事項を確認してください）。
 
 ## Mote について
 
@@ -40,7 +40,7 @@ Mote は [Bitan 氏の Cat Cursor](https://www.catcursor.space/) に着想を得
 
 アンインストール用スクリプトが同梱されています。緊急停止ショートカットは `Ctrl + Alt + Shift + M` です。カーソル復旧プロセスもありますが、すべての障害で復旧できる保証はありません。
 
-現在の ZIP の SHA-256：`be656b2f2cebc331eb74bb3d0e3a41fd8435052f9053fbb9454fec9ec5874711`。
+ZIP の検証：[SHA-256 チェックサム](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip.sha256)。
 
 ## フィードバック
 
