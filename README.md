@@ -20,14 +20,14 @@ This release is an **installer preview**, not a portable or independently securi
 
 - The cat follows the pointer and reacts to clicks, scrolling, dragging and shaking.
 - Tray controls for cat, laser dot, system cursor visibility, character, color, size, pause and exit.
-- Game detection intended to suspend the companion, plus a visual meow when the system volume changes.
+- Game detection intended to suspend the companion, plus a visual meow when you change system volume (drag the taskbar volume slider, click the speaker slider, or press volume/mute keys; no sound is played).
 - Bundled Node.js and Skia rendering dependencies.
 
 **Important:** the current installer requires administrator permission, adds its self-signed signing certificate to the computer's Trusted Root and Trusted Publisher stores, creates a startup shortcut by default and hides the system pointer by default. This is not equivalent to a publicly trusted signature. Do not bypass Windows security warnings. The installer and recovery behavior have not been independently validated across clean Windows 10/11 PCs. If unsure, use the web playground while a lower-privilege release is prepared.
 
 The release includes an uninstall script. Its intended emergency pause shortcut is `Ctrl + Alt + Shift + M`; the companion also includes a cursor-recovery process, but recovery in every failure case is not guaranteed.
 
-SHA-256 of the current archive: `6d69ee21d034d43dcf7b7ca31bf7cede61a2938b595b8408e3324b7b889dff9a`.
+SHA-256 of the current archive: `be656b2f2cebc331eb74bb3d0e3a41fd8435052f9053fbb9454fec9ec5874711`.
 
 ## Feedback
 
