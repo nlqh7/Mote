@@ -1,8 +1,15 @@
+<div align="center">
+
 # Mote 微灵
 
-[English](README.md) · [日本語](README.ja.md)
+**一只在桌面陪你移动、玩耍的小猫。**
 
-一只在桌面陪你移动、玩耍的小猫。
+[![发行版本](https://img.shields.io/github/v/release/nlqh7/Mote?style=flat-square&color=30363d)](https://github.com/nlqh7/Mote/releases)
+[![平台](https://img.shields.io/badge/platform-Windows%20x64-30363d?style=flat-square)](https://github.com/nlqh7/Mote/releases)
+
+[English](README.md) · **简体中文** · [日本語](README.ja.md)
+
+</div>
 
 **网页试玩：** [打开 Mote 试玩网页](https://nlqh.online/mote/#play)
 

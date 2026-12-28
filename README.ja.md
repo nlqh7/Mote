@@ -1,8 +1,15 @@
+<div align="center">
+
 # Mote
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+**デスクトップのカーソルに寄り添う小さな猫。**
 
-デスクトップのカーソルに寄り添う小さな猫。
+[![リリース](https://img.shields.io/github/v/release/nlqh7/Mote?style=flat-square&color=30363d)](https://github.com/nlqh7/Mote/releases)
+[![プラットフォーム](https://img.shields.io/badge/platform-Windows%20x64-30363d?style=flat-square)](https://github.com/nlqh7/Mote/releases)
+
+[English](README.md) · [简体中文](README.zh-CN.md) · **日本語**
+
+</div>
 
 **ブラウザ版：** [Mote を試す](https://nlqh.online/mote/#play)
 

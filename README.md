@@ -1,8 +1,15 @@
+<div align="center">
+
 # Mote
 
-[简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+**A small, playful cursor companion for your desktop.**
 
-A small, playful cursor companion for your desktop.
+[![Release](https://img.shields.io/github/v/release/nlqh7/Mote?style=flat-square&color=30363d)](https://github.com/nlqh7/Mote/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-30363d?style=flat-square)](https://github.com/nlqh7/Mote/releases)
+
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+</div>
 
 **Web playground:** [Try Mote in your browser](https://nlqh.online/mote/#play)
 
