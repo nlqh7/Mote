@@ -14,7 +14,7 @@ A small, playful cursor companion, built around real-time motion and interaction
 
 - 全部版本与更新日志：[GitHub Releases](https://github.com/nlqh7/Mote/releases)
 - 当前版本：**v0.6.0**（Windows 10 / 11 64 位，推荐 Windows 11）
-- 压缩包 SHA256：`b4adfffea0837982b211363805caa2175eb4f2406f87ba97c56f7dad86a5b204`（Release 附件中另附 `.sha256` 文件）
+- 压缩包 SHA256：`6d69ee21d034d43dcf7b7ca31bf7cede61a2938b595b8408e3324b7b889dff9a`（Release 附件中另附 `.sha256` 文件）
 
 ### 安装方法
 
@@ -31,6 +31,7 @@ A small, playful cursor companion, built around real-time motion and interaction
 - **默认模式**：「猫咪 + 红点」，系统原生鼠标默认隐藏（猫咪和红点充当指针；红点被猫遮住或猫休息时自动淡出）。
 - **托盘图标右键菜单**（白底圆角中文菜单）可切换：猫咪 / 猫咪+红点 / 仅红点、**「显示原鼠标」**（勾选即恢复系统箭头并关闭红点）、角色（Ink / SoftStep）、毛色、大小、系统面板跟随方式、暂停、退出。
 - **打游戏时猫绝不挡准星（默认自动开启）**：前台切到游戏时（常见游戏进程、Unreal / Unity 窗口、非浏览器/非播放器的无边框全屏游戏等），猫和红点会**立即自动隐藏并恢复你的系统原鼠标**，同时停止画面渲染；切回桌面、浏览器、聊天软件后自动回来。正常全屏看视频不受影响。
+- **调音量猫会叫**：按键盘或笔记本 Fn 音量键（音量加 / 音量减 / 静音），猫咪会张嘴叫（视觉动画 + 气泡，不播放声音，也不影响系统正常调音量）；托盘「角色 → 叫一声」也能手动触发。
 - **应急恢复**：任何时候按 **`Ctrl + Alt + Shift + M`** 可暂停/恢复猫咪（暂停时自动恢复系统原鼠标）。即使直接结束猫进程，独立的 `MoteCursorGuard.exe` 守护进程也会在几十毫秒内自动恢复系统光标，不会把鼠标弄丢。
 
 ### 卸载方法
