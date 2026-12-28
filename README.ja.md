@@ -4,7 +4,9 @@
 
 デスクトップのカーソルに寄り添う小さな猫。
 
-**[ブラウザで試す](https://nlqh.online/mote/#play)** · **[リリースとダウンロード](https://github.com/nlqh7/Mote/releases)**
+**ブラウザ版：** [Mote を試す](https://nlqh.online/mote/#play)
+
+**Windows 版ダウンロード：** [GitHub Releases](https://github.com/nlqh7/Mote/releases)
 
 ## Mote について
 

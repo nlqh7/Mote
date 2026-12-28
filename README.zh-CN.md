@@ -4,7 +4,9 @@
 
 一只在桌面陪你移动、玩耍的小猫。
 
-**[网页试玩](https://nlqh.online/mote/#play)** · **[发行版本与下载](https://github.com/nlqh7/Mote/releases)**
+**网页试玩：** [打开 Mote 试玩网页](https://nlqh.online/mote/#play)
+
+**桌面版下载：** [前往 GitHub Releases 下载](https://github.com/nlqh7/Mote/releases)
 
 ## 关于 Mote
 

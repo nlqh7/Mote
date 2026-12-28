@@ -4,7 +4,9 @@
 
 A small, playful cursor companion for your desktop.
 
-**[Try Mote in your browser](https://nlqh.online/mote/#play)** · **[Releases & downloads](https://github.com/nlqh7/Mote/releases)**
+**Web playground:** [Try Mote in your browser](https://nlqh.online/mote/#play)
+
+**Windows download:** [Releases & downloads](https://github.com/nlqh7/Mote/releases)
 
 ## Project
 
