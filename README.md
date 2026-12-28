@@ -33,7 +33,7 @@ This release is an **installer preview**, not a portable or independently securi
 
 - The cat follows the pointer and reacts to clicks, scrolling, dragging and shaking.
 - Tray controls for cat, laser dot, system cursor visibility, character, color, size, pause and exit.
-- Game detection intended to suspend the companion, plus a visual meow when you change system volume (drag the taskbar volume slider, click the speaker slider, or press volume/mute keys; no sound is played; loudness and MEOW! vs MEOW bubble follow the resulting volume level).
+- Game detection intended to suspend the companion, plus a meow with synthesized sound and mouth/bubble animation when you change system volume (drag the taskbar volume slider, click the speaker slider, or press volume/mute keys; loudness, pitch and MEOW! vs MEOW bubble follow the resulting volume level; sound can be toggled under Tray -> 角色 -> 喵叫声音).
 - Bundled Node.js and Skia rendering dependencies.
 
 **Important:** the current installer requires administrator permission, adds its self-signed signing certificate to the computer's Trusted Root and Trusted Publisher stores, creates a startup shortcut by default and hides the system pointer by default. This is not equivalent to a publicly trusted signature. Do not bypass Windows security warnings. The installer and recovery behavior have not been independently validated across clean Windows 10/11 PCs. If unsure, use the web playground while a lower-privilege release is prepared.
