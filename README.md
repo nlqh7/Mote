@@ -12,6 +12,10 @@ Mote is an unofficial, independently implemented recreation inspired by [Cat Cur
 
 If you love the original idea, [purchase the official Cat Cursor and support its creator](https://www.catcursor.space/). Mote is not affiliated with Bitan.
 
+## Desktop in action
+
+<p align="center"><img src="assets/mote-desktop-demo.gif" alt="Mote reacting to real interactions in a spreadsheet" width="400"></p>
+
 ## Windows desktop
 
 [v0.6.0 release and changelog](https://github.com/nlqh7/Mote/releases/tag/v0.6.0) · Windows x64 · ZIP, 47.8 MiB

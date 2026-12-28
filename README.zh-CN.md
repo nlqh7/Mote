@@ -12,6 +12,10 @@ Mote 是受到 [Bitan 的 Cat Cursor](https://www.catcursor.space/) 启发后独
 
 喜欢这个创意的话，欢迎 [购买正版 Cat Cursor，支持原作者](https://www.catcursor.space/)！Mote 与 Bitan 无官方关联。
 
+## 桌面实录
+
+<p align="center"><img src="assets/mote-desktop-demo.gif" alt="真实桌面中小猫随鼠标操作的演示" width="400"></p>
+
 ## Windows 桌面版
 
 [v0.6.0 发行与更新日志](https://github.com/nlqh7/Mote/releases/tag/v0.6.0) · Windows x64 · ZIP 约 47.8 MiB
@@ -20,14 +24,14 @@ Mote 是受到 [Bitan 的 Cat Cursor](https://www.catcursor.space/) 启发后独
 
 - 跟随指针，响应点击、滚轮、拖动与甩动。
 - 托盘可调整猫咪、红点、原鼠标显示、角色、毛色、大小、暂停与退出。
-- 游戏检测自动暂停陪伴效果，音量按键触发无声喵叫动画。
+- 游戏检测自动暂停陪伴效果，拖动或点击任务栏音量滑块、按音量键或静音键，触发无声喵叫动画。
 - 内置 Node.js 与 Skia 运行组件，无需额外安装开发环境。
 
 **安装前请注意：** 当前安装器需要管理员权限，会将项目自签名证书导入计算机级受信任根证书和发布者证书库；默认创建开机启动快捷方式并隐藏原鼠标。自签名不等同于公开可信的数字签名，不要绕过 Windows 安全警告。目前尚未在独立干净的 Windows 10/11 机器上完成安装与异常恢复验证。不确定时，建议先试玩网页版，等待低权限版本。
 
 包内附有卸载脚本。应急暂停快捷键为 `Ctrl + Alt + Shift + M`，程序包含光标恢复守护机制，但还不能保证所有异常情况都能恢复。
 
-当前 ZIP SHA-256：`6d69ee21d034d43dcf7b7ca31bf7cede61a2938b595b8408e3324b7b889dff9a`。
+当前 ZIP SHA-256：`be656b2f2cebc331eb74bb3d0e3a41fd8435052f9053fbb9454fec9ec5874711`。
 
 ## 反馈
 
