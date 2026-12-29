@@ -9,21 +9,23 @@
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-</div>
+<p><img src="assets/mote-desktop-demo.gif" alt="Mote reacting to real interactions in a spreadsheet" width="520"></p>
+
+<p><a href="https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip"><img src="https://img.shields.io/badge/DOWNLOAD-Windows%20x64-238636?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows installer ZIP" height="42"></a></p>
+
+Windows x64 · ZIP 47.8 MiB · Installer preview; read the installation notes below.
+
+[Download Windows installer ZIP](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [Release notes](https://github.com/nlqh7/Mote/releases/tag/v0.6.0)
 
 **Web playground:** [Try Mote in your browser](https://nlqh.online/mote/#play)
 
-**Windows download:** [Download the installer ZIP](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [Release notes](https://github.com/nlqh7/Mote/releases/tag/v0.6.0) (installer preview; see installation notes below).
+</div>
 
 ## Project
 
 Mote is an unofficial, independently implemented recreation inspired by [Cat Cursor by Bitan](https://www.catcursor.space/). The goal is to recreate its interaction experience in our own implementation, not to decompile the original desktop app or port its source. The rendering, movement and input implementations differ, with our own desktop performance and interaction adjustments. We do not claim exact feature parity.
 
 If you love the original idea, [purchase the official Cat Cursor and support its creator](https://www.catcursor.space/). Mote is not affiliated with Bitan.
-
-## Desktop in action
-
-<p align="center"><img src="assets/mote-desktop-demo.gif" alt="Mote reacting to real interactions in a spreadsheet" width="400"></p>
 
 ## Windows desktop
 
