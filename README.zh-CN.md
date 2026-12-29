@@ -9,21 +9,23 @@
 
 [English](README.md) · **简体中文** · [日本語](README.ja.md)
 
-</div>
+<p><img src="assets/mote-desktop-demo.gif" alt="真实桌面中小猫随鼠标操作的演示" width="520"></p>
+
+<p><a href="https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip"><img src="https://img.shields.io/badge/%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-Windows%20x64-238636?style=for-the-badge&logo=windows&logoColor=white" alt="直接下载 Windows 安装 ZIP" height="42"></a></p>
+
+Windows x64 · ZIP 约 47.8 MiB · 安装预览版，请先阅读下方安装说明。
+
+[直接下载 Windows 安装 ZIP](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [版本记录](https://github.com/nlqh7/Mote/releases/tag/v0.6.0)
 
 **网页试玩：** [打开 Mote 试玩网页](https://nlqh.online/mote/#play)
 
-**桌面版下载：** [直接下载 Windows ZIP](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [版本记录](https://github.com/nlqh7/Mote/releases/tag/v0.6.0)（安装预览版，请先看下方安装说明）。
+</div>
 
 ## 关于 Mote
 
 Mote 是受到 [Bitan 的 Cat Cursor](https://www.catcursor.space/) 启发后独立实现的非官方复刻项目，以还原交互体验为目标，而非反编译原版桌面程序或直接移植其源码。我们的渲染、动作与输入实现存在差异，并对桌面性能和部分交互做了自己的优化；目前不宣称与原版完全等同。
 
 喜欢这个创意的话，欢迎 [购买正版 Cat Cursor，支持原作者](https://www.catcursor.space/)！Mote 与 Bitan 无官方关联。
-
-## 桌面实录
-
-<p align="center"><img src="assets/mote-desktop-demo.gif" alt="真实桌面中小猫随鼠标操作的演示" width="400"></p>
 
 ## Windows 桌面版
 
