@@ -9,21 +9,23 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **日本語**
 
-</div>
+<p><img src="assets/mote-desktop-demo.gif" alt="実際の表計算ソフト操作に反応する Mote" width="520"></p>
+
+<p><a href="https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-Windows%20x64-238636?style=for-the-badge&logo=windows&logoColor=white" alt="Windows インストーラー ZIP をダウンロード" height="42"></a></p>
+
+Windows x64 · ZIP 約 47.8 MiB · プレビュー版です。下記の注意事項をご確認ください。
+
+[Windows インストーラー ZIP をダウンロード](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [変更履歴](https://github.com/nlqh7/Mote/releases/tag/v0.6.0)
 
 **ブラウザ版：** [Mote を試す](https://nlqh.online/mote/#play)
 
-**Windows 版ダウンロード：** [インストーラー ZIP をダウンロード](https://github.com/nlqh7/Mote/releases/download/v0.6.0/Mote-Desktop-0.6.0-win-x64.zip) · [変更履歴](https://github.com/nlqh7/Mote/releases/tag/v0.6.0)（プレビュー版、下記の注意事項を確認してください）。
+</div>
 
 ## Mote について
 
 Mote は [Bitan 氏の Cat Cursor](https://www.catcursor.space/) に着想を得た非公式の独立実装です。元のデスクトップアプリを逆コンパイルしたり、そのソースコードを移植したりするのではなく、操作体験を独自の実装で再現することを目指しています。描画、動作、入力処理には独自の調整を加えています。現時点では完全な機能互換性を保証しません。
 
 元のアイデアが気に入った方は、[公式 Cat Cursor を購入して作者を応援](https://www.catcursor.space/)してください。Mote と Bitan 氏に公式な関係はありません。
-
-## デスクトップでの動作
-
-<p align="center"><img src="assets/mote-desktop-demo.gif" alt="実際の表計算ソフト操作に反応する Mote" width="400"></p>
 
 ## Windows 版
 
