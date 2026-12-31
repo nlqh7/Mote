@@ -48,8 +48,8 @@ Mote 是受到 [Bitan 的 Cat Cursor](https://www.catcursor.space/) 启发后独
 
 遇到问题，请在 [Issues](https://github.com/nlqh7/Mote/issues) 提供系统版本、缩放比例及复现步骤。喜欢的话，也欢迎点一颗 Star。
 
-## 分发说明
+## 源码与许可证
 
-此仓库是公开的项目主页、发行与反馈入口，并非完整开发源码仓库。桌面安装包含程序、运行脚本和依赖。Mote 自有组件未授予开源许可，未经授权不得转售或重新分发；第三方组件仍遵循各自许可证。
+网页端和 Windows 桌面端源码、构建脚本与测试现按 [GPL-3.0](LICENSE) 开放。参见[源码与开发说明](SOURCE.md)、[Windows 构建说明](desktop/README.md)和[第三方资源声明](THIRD-PARTY-NOTICES.md)。实验性 SoftStep 网格数据未随源码分发，标准 05 渲染仍可使用；已发布的安装预览包保持原样。
 
 © 2026 NLQH.

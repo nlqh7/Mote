@@ -48,8 +48,8 @@ Archive integrity: [SHA-256 checksum file](https://github.com/nlqh7/Mote/release
 
 [Report a problem](https://github.com/nlqh7/Mote/issues) with your Windows version, display scaling and reproduction steps. If you enjoy Mote, a Star is appreciated.
 
-## Distribution
+## Source and license
 
-This repository is the public project page for releases and feedback, not the complete development source. The desktop distribution contains binaries, runtime scripts and dependencies; no open-source license is granted for Mote's proprietary components. Unauthorized resale or redistribution of those components is not permitted. Third-party components retain their own licenses.
+The web and Windows desktop source code, build scripts and tests are now available under the [GNU General Public License v3.0](LICENSE). See [source and development notes](SOURCE.md) and [Windows build instructions](desktop/README.md). See [asset and dependency notices](THIRD-PARTY-NOTICES.md) for separate licenses and exclusions. The experimental SoftStep mesh payload is not included; the standard independent 05 renderer remains available. Existing installer preview releases are retained unchanged and are not retroactively relicensed as complete binary packages.
 
 © 2026 NLQH.

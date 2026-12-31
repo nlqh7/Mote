@@ -1,0 +1,54 @@
+# Local development artifacts; do not commit existing reference archives or user data.
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.vite/
+dist/
+build/
+.tmp/
+.cache/
+*.log
+.env
+.env.*
+!.env.example
+user-data/
+reference-archive/
+browser-profile*/
+
+# Consolidated local research/history; keep out of production Git by default.
+/references/
+/previous-work/
+/docs/COPY-MANIFEST.csv
+/docs/COPY-EXCLUSIONS.csv
+/docs/ASSEMBLY-SUMMARY.json
+
+# Private local handoff notes and test harnesses with machine-specific paths.
+/AGENTS.md
+/.codex/
+/START-PROMPT.md
+/docs/*
+/review/*
+!/review/05.8/
+!/review/05.9/
+/review/05.9/*
+!/review/05.9/views.png
+!/review/05.9/cycles-40.png
+!/review/05.9/gaits.png
+/tools/*
+!/tools/preview.cjs
+!/tools/capture.js
+!/tools/load.cjs
+!/tools/ground.cjs
+!/tools/gestures.cjs
+!/tools/boundaries.cjs
+!/tools/compare.cjs
+!/tools/audit.cjs
+!/tools/softstep.cjs
+
+# Local packaging and signing files
+/release-candidate/
+*.pfx
+*.p12
+*.key
+*.pem

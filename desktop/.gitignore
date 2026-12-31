@@ -1,0 +1,16 @@
+out/
+out-tests/
+dist/
+bin/
+obj/
+node_modules/
+*.exe
+*.node
+*.a
+*.log
+*.csv
+tests/*.txt
+tests/*.png
+!tests/proof-cat-input.png
+.DS_Store
+Thumbs.db

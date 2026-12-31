@@ -1,0 +1,16 @@
+{
+  "name": "mote-desktop",
+  "version": "0.6.0",
+  "private": true,
+  "description": "Mote native Windows desktop companion (Win11 UIAccess, game auto-hide)",
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File ./build.ps1",
+    "test": "powershell -NoProfile -ExecutionPolicy Bypass -File ./run-tests.ps1"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}
